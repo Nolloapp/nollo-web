@@ -1,0 +1,14 @@
+{
+  "name": "Nollo",
+  "short_name": "Nollo",
+  "start_url": "/nollo-web/",
+  "scope": "/nollo-web/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EAF4F3",
+  "theme_color": "#EAF4F3",
+  "icons": [
+    { "src": "/nollo-web/nollo-icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/nollo-web/nollo-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
